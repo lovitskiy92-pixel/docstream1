@@ -1,0 +1,34 @@
+project_id = "yvrulactdabmaojranct"
+
+[functions.send-event-reminders]
+verify_jwt = false
+
+[functions.create-speaker]
+verify_jwt = true
+
+[functions.create-monobank-payment]
+verify_jwt = false
+
+[functions.send-password-recovery]
+verify_jwt = false
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.verify-password-and-send-otp]
+verify_jwt = false
+
+[functions.notify-speaker-application]
+verify_jwt = false
+
+[functions.monobank-webhook]
+verify_jwt = false
+
+[functions.check-user-issues]
+verify_jwt = false
+
+[functions.admin-reset-password]
+verify_jwt = true
+
+[functions.notify-new-event]
+verify_jwt = false
